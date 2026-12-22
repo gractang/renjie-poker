@@ -9,7 +9,8 @@
     "scheme": "pickem-poker",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.pickempoker.app",
+      "bundleIdentifier": "com.aequa-labs.pickempoker",
+      "appleTeamId": "8364N6GSF5",
       "usesAppleSignIn": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
